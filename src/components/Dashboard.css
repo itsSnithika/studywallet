@@ -1,0 +1,53 @@
+.dashboard{
+height:100vh;
+width:200%;
+background:#000;
+color:white;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:flex-start;   /* move content slightly up */
+padding-top:60px;
+box-sizing:border-box;
+}
+
+.dashboard-title{
+font-size:44px;
+color:#FFD700;
+margin-bottom:60px;
+letter-spacing:1px;
+}
+
+.dashboard-row{
+display:flex;
+gap:40px;                  /* more spacing between cards */
+justify-content:center;
+flex-wrap:wrap;
+width:100%;
+max-width:1200px;         /* prevents too much stretching */
+}
+
+.dashboard-card{
+background:#111;
+border:5px solid #FFD700;
+border-radius:15px;
+padding:40px 40px;
+text-align:center;
+font-size:40px;
+cursor:pointer;
+transition:0.3s;
+width:220px;              /* increased width */
+box-shadow:0 0 15px rgba(255,215,0,0.2);
+}
+
+.dashboard-card p{
+font-size:14px;
+margin-top:12px;
+}
+
+.dashboard-card:hover{
+transform:translateY(-8px) scale(1.08);
+background:#FFD700;
+color:black;
+box-shadow:0 0 25px rgba(255,215,0,0.6);
+}

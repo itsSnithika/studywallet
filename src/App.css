@@ -1,38 +1,227 @@
-.App {
-  text-align: center;
+/*body{
+margin:0;
+font-family:Segoe UI;
+background:black;
+overflow:hidden;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* center container */
+
+.main-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* login card */
+
+.card{
+background:#111;
+padding:40px;
+border-radius:15px;
+width:350px;
+border:2px solid #ffcc00;
+box-shadow:0 0 30px rgba(255,204,0,0.6);
+position:relative;
+z-index:10;
 }
 
-.App-header {
-  background-color: #282c34;
+/* floating icons */
+
+.float{
+position:absolute;
+width:70px;
+opacity:0.9;
+animation: float 10s infinite ease-in-out;
+}
+
+/* individual positions */
+
+.money{
+top:10%;
+left:8%;
+}
+
+.books{
+bottom:12%;
+left:15%;
+}
+
+.wallet{
+top:15%;
+right:10%;
+}
+
+.timetable{
+bottom:15%;
+right:18%;
+}
+
+.student{
+top:60%;
+right:30%;
+}
+
+.bag{
+top:40%;
+left:5%;
+}
+
+/* animation */
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-25px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* switch text */
+
+.switch-text{
+color:white;
+text-align:center;
+margin-top:15px;
+}
+
+.switch-text span{
+color:#ffcc00;
+cursor:pointer;
+font-weight:bold;
+}
+/* form container */
+.form-container{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+/* heading */
+.form-container h2{
+color:#ffcc00;
+margin-bottom:20px;
+}
+
+/* input fields */
+.form-container input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:8px;
+border:none;
+background:#222;
+color:white;
+outline:none;
+}
+
+/* placeholder text */
+.form-container input::placeholder{
+color:#bbb;
+}
+
+/* buttons */
+.form-container button{
+width:100%;
+padding:12px;
+background:#ffcc00;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* button hover */
+.form-container button:hover{
+background:#ffd633;
+}
+.main-container {
+  width: 100%;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Responsive text */
+h1 {
+  font-size: clamp(24px, 5vw, 40px);
+}
+
+h2 {
+  font-size: clamp(20px, 4vw, 30px);
+}
+
+/* Cards responsive */
+.dashboard-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 200px;
+}
+.input-group {
+  position: relative;
+  margin: 15px 0;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.input-group label {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  color: gray;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+/* when typing */
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #FFD700;
+  background: #0f0d0d;
+  padding: 0 5px;
+}
+body.dark {
+  background: #000;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+body.light {
+  background: #ffffff;
+  color: black;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* cards auto theme */
+.card-dark {
+  background: #0f0d0d;
+  color: white;
+}
+
+.card-light {
+  background: #ffffff;
+  color: black;
+}
+
+/* smooth transition */
+body {
+  transition: all 0.3s ease;
 }
